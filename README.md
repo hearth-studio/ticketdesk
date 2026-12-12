@@ -6,7 +6,7 @@
 
 Support tickets for Discord servers. Members click **Open a ticket**, fill in a short form, and get a private thread with your staff team. Staff claim it, sort it out, and close it with a reason. Closed tickets can be logged to a channel.
 
-**[Add ticketdesk to your server](https://discord.com/oauth2/authorize?client_id=CLIENT_ID)**
+**[Add ticketdesk to your server](https://discord.com/oauth2/authorize?client_id=1581144349197213738)**
 
 Built with discord.js v14 and TypeScript.
 
